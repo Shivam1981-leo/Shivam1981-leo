@@ -8,7 +8,7 @@ Third-year undergraduate in Computer Science & Engineering with hands-on experie
 
 **B.Tech in Computer Science & Engineering (CGPA: 9.19)**  
 MIT World Peace University | Pune, India  
-2022 - 2026
+2024 - 2028
 
 ### 💼 Experience
 
